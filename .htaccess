@@ -1,0 +1,13 @@
+# Включить mod_rewrite
+RewriteEngine On
+
+# Пример: редирект на public для index.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ public/$1 [L]
+
+# Защита .env
+<Files ".env">
+    Order allow,deny
+    Deny from all
+</Files>

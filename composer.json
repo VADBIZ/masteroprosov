@@ -1,0 +1,15 @@
+{
+    "name": "vadev/telegram-poll-bot",
+    "description": "Telegram Poll Bot",
+    "type": "project",
+    "require": {
+        "php": ">=7.4",
+        "ext-pdo": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "Src\\": "src/",
+            "Utils\\": "utils/"
+        }
+    }
+}
